@@ -16,7 +16,7 @@ fn type_text(text: String) {
         };
 
         // Allow time for window minimize & focus switch
-        thread::sleep(time::Duration::from_millis(500));
+        thread::sleep(time::Duration::from_millis(1000));
 
         // Character-by-character typing (most reliable)
         for ch in text.chars() {
@@ -26,7 +26,7 @@ fn type_text(text: String) {
                 eprintln!("Failed to type '{}': {}", s, e);
             }
 
-            thread::sleep(time::Duration::from_millis(5));
+            thread::sleep(time::Duration::from_millis(60));
         }
     });
 }

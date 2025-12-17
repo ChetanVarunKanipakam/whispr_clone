@@ -44,8 +44,7 @@ function App() {
 
   return (
     <div className="container">
-      <h2>Wispr Flow Clone</h2>
-      
+      <h2>Wispr Clone</h2>
       {/* Error Display */}
       {error && <div className="error-bar"><AlertTriangle size={18} />{error}</div>}
 

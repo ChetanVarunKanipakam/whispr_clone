@@ -23,7 +23,7 @@ The primary goal was to demonstrate proficiency in integrating a real-time AI se
 3.  **Visual Feedback:** Clear status indicators (`IDLE`, `CONNECTING`, `LISTENING`, `ERROR`) and visual changes on the MIC button.
 4.  **Robust Error Handling:** Catches and displays common errors (Microphone Denial, API failures).
 5.  **Native Text Insertion:** Inserts the full transcribed text into the currently active application (e.g., Notepad, Word) via a synchronized Rust command.
-
+6.  **Asks Permission for the first time:** When the desktop application is first launched it asks for audio permission.
 ## 🧱 Architectural Decisions
 
 ### 1. Separation of Concerns (Frontend vs. Backend)
